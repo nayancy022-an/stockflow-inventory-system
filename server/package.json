@@ -1,3 +1,4 @@
+
 {
   "name": "stockflow-server",
   "version": "1.0.0",
@@ -44,13 +45,7 @@
     "prisma": "^5.22.0",
     "supertest": "^7.0.0",
     "tsx": "^4.19.2",
-    "typescript": "^5.9.3",
+    "typescript": "5.9.3",
     "vitest": "4.1.12"
-  },
-  "allowScripts": {
-    "@prisma/client@5.22.0": true,
-    "@prisma/engines@5.22.0": true,
-    "esbuild@0.28.2": true,
-    "esbuild@0.21.5": true
   }
 }
